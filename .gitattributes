@@ -1,0 +1,4 @@
+# Pinned inputs are hashed as bytes; preserve the instructor's LF line endings.
+benchmarks/tau2_bench_lite/** text eol=lf
+agent_harness/** text eol=lf
+slices/** text eol=lf
